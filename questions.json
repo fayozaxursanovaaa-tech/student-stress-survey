@@ -1,0 +1,211 @@
+[
+  {
+    "id": 1,
+    "question": "When you receive a new assignment, what is your immediate emotional reaction?",
+    "options": [
+      { "text": "Excited and ready to begin", "score": 0 },
+      { "text": "Calm and organised", "score": 1 },
+      { "text": "Mildly uneasy but manageable", "score": 2 },
+      { "text": "Noticeably tense and unsure", "score": 3 },
+      { "text": "Overwhelmed and distressed", "score": 4 }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "How would you describe the quality of your sleep during an exam period?",
+    "options": [
+      { "text": "Deep and refreshing every night", "score": 0 },
+      { "text": "Mostly restful with minor disturbances", "score": 1 },
+      { "text": "Inconsistent — good some nights, poor others", "score": 2 },
+      { "text": "Frequently broken or too short", "score": 3 },
+      { "text": "Barely sleeping at all", "score": 4 }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "How do you feel when a lecturer returns a lower grade than you expected?",
+    "options": [
+      { "text": "I accept it calmly and plan to improve", "score": 0 },
+      { "text": "Slightly disappointed but quickly recover", "score": 1 },
+      { "text": "Upset for a day or two", "score": 2 },
+      { "text": "Deeply discouraged for a long time", "score": 3 },
+      { "text": "I feel like giving up entirely", "score": 4 }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "How easily can you switch off from academic thoughts during leisure time?",
+    "options": [
+      { "text": "Very easily — I fully enjoy my free time", "score": 0 },
+      { "text": "Mostly, with occasional study thoughts", "score": 1 },
+      { "text": "Sometimes, but studies keep creeping in", "score": 2 },
+      { "text": "Rarely — I almost always feel guilty relaxing", "score": 3 },
+      { "text": "Never — I cannot stop thinking about tasks", "score": 4 }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "When multiple deadlines fall in the same week, how do you typically cope?",
+    "options": [
+      { "text": "I plan ahead and handle them without stress", "score": 0 },
+      { "text": "I manage with minor pressure", "score": 1 },
+      { "text": "I feel stressed but still deliver", "score": 2 },
+      { "text": "I struggle significantly and may miss deadlines", "score": 3 },
+      { "text": "I feel paralysed and cannot function properly", "score": 4 }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "How often do you notice physical discomfort (tight shoulders, stomach knots, headaches) linked to your studies?",
+    "options": [
+      { "text": "Never", "score": 0 },
+      { "text": "Rarely — maybe once a month", "score": 1 },
+      { "text": "Occasionally — a few times a month", "score": 2 },
+      { "text": "Regularly — several times a week", "score": 3 },
+      { "text": "Almost daily", "score": 4 }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "How confident do you feel about your ability to successfully complete your degree?",
+    "options": [
+      { "text": "Very confident", "score": 0 },
+      { "text": "Mostly confident", "score": 1 },
+      { "text": "Uncertain at times", "score": 2 },
+      { "text": "Frequently doubtful", "score": 3 },
+      { "text": "I do not believe I can finish it", "score": 4 }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "How satisfied are you with the balance between your study time and personal life?",
+    "options": [
+      { "text": "Very satisfied — the balance feels right", "score": 0 },
+      { "text": "Mostly satisfied", "score": 1 },
+      { "text": "Neutral — something feels off", "score": 2 },
+      { "text": "Dissatisfied — studies dominate everything", "score": 3 },
+      { "text": "Very dissatisfied — I have no personal life", "score": 4 }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "How do you respond when you do not understand a topic despite studying hard?",
+    "options": [
+      { "text": "I seek help immediately and stay calm", "score": 0 },
+      { "text": "I feel mildly frustrated but keep trying", "score": 1 },
+      { "text": "I feel stuck and lose motivation temporarily", "score": 2 },
+      { "text": "I feel anxious and begin to doubt myself", "score": 3 },
+      { "text": "I feel hopeless and stop engaging with the topic", "score": 4 }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "How often do you engage in activities that genuinely recharge you (sport, hobbies, social time)?",
+    "options": [
+      { "text": "Daily or almost daily", "score": 0 },
+      { "text": "Several times a week", "score": 1 },
+      { "text": "Once a week", "score": 2 },
+      { "text": "Rarely — once or twice a month", "score": 3 },
+      { "text": "Almost never", "score": 4 }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "How would you describe the level of support you receive from people close to you (family or friends)?",
+    "options": [
+      { "text": "Strong and consistent support", "score": 0 },
+      { "text": "Generally supportive", "score": 1 },
+      { "text": "Limited but present", "score": 2 },
+      { "text": "Mostly absent", "score": 3 },
+      { "text": "I feel completely alone in my struggles", "score": 4 }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "When you compare your academic progress to your classmates, how do you typically feel?",
+    "options": [
+      { "text": "Content — I focus on my own journey", "score": 0 },
+      { "text": "Mildly curious but not troubled", "score": 1 },
+      { "text": "Occasionally envious or insecure", "score": 2 },
+      { "text": "Frequently inferior and demotivated", "score": 3 },
+      { "text": "Constantly inadequate and hopeless", "score": 4 }
+    ]
+  },
+  {
+    "id": 13,
+    "question": "How often do you feel a sense of purpose or meaning in what you are studying?",
+    "options": [
+      { "text": "Always — I am passionate about my field", "score": 0 },
+      { "text": "Often", "score": 1 },
+      { "text": "Sometimes", "score": 2 },
+      { "text": "Rarely", "score": 3 },
+      { "text": "Never — I feel my studies are pointless", "score": 4 }
+    ]
+  },
+  {
+    "id": 14,
+    "question": "How comfortable are you asking lecturers or tutors for academic help when you need it?",
+    "options": [
+      { "text": "Very comfortable — I ask whenever needed", "score": 0 },
+      { "text": "Comfortable enough", "score": 1 },
+      { "text": "Slightly hesitant", "score": 2 },
+      { "text": "Uncomfortable — I usually avoid asking", "score": 3 },
+      { "text": "I never ask for help regardless of how lost I feel", "score": 4 }
+    ]
+  },
+  {
+    "id": 15,
+    "question": "How often do thoughts about your academic performance interrupt your daily activities or conversations?",
+    "options": [
+      { "text": "Almost never", "score": 0 },
+      { "text": "Occasionally, without disrupting my day", "score": 1 },
+      { "text": "Fairly often", "score": 2 },
+      { "text": "Very often and it distracts me", "score": 3 },
+      { "text": "Constantly — I cannot focus on anything else", "score": 4 }
+    ]
+  },
+  {
+    "id": 16,
+    "question": "How do you feel the morning before a major presentation or exam?",
+    "options": [
+      { "text": "Energised and ready", "score": 0 },
+      { "text": "Mildly nervous but in control", "score": 1 },
+      { "text": "Quite anxious", "score": 2 },
+      { "text": "Severely anxious — difficulty eating or thinking clearly", "score": 3 },
+      { "text": "Panic attack or complete mental shutdown", "score": 4 }
+    ]
+  },
+  {
+    "id": 17,
+    "question": "How would you rate your ability to ask a classmate for academic collaboration or study support?",
+    "options": [
+      { "text": "Very easy — I do it regularly", "score": 0 },
+      { "text": "Easy enough", "score": 1 },
+      { "text": "Slightly uncomfortable", "score": 2 },
+      { "text": "I avoid it even when I need help", "score": 3 },
+      { "text": "I never reach out — I study completely alone", "score": 4 }
+    ]
+  },
+  {
+    "id": 18,
+    "question": "After completing a piece of work and submitting it, how do you feel?",
+    "options": [
+      { "text": "Relieved and proud", "score": 0 },
+      { "text": "Satisfied overall", "score": 1 },
+      { "text": "Neutral or indifferent", "score": 2 },
+      { "text": "Anxious about the result despite having submitted", "score": 3 },
+      { "text": "Regretful and convinced I have failed", "score": 4 }
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Looking ahead at the next month of your academic life, how do you feel overall?",
+    "options": [
+      { "text": "Positive and looking forward to it", "score": 0 },
+      { "text": "Cautiously optimistic", "score": 1 },
+      { "text": "Uncertain and slightly worried", "score": 2 },
+      { "text": "Anxious and dreading it", "score": 3 },
+      { "text": "Hopeless — I cannot see a way through", "score": 4 }
+    ]
+  }
+]
